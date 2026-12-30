@@ -25,9 +25,9 @@ while true; do
     [[ "$cpu_idle" =~ ^[0-9]+$ ]] || cpu_idle=0
 
     if [ "$mouse_idle" -ge "$MOUSE_IDLE_THRESHOLD" ]; then
-        mouse_status="OK"
+        mouse_status="✅"
     else
-        mouse_status="NO"
+        mouse_status="❌"
     fi
 
     if [ "$cpu_idle" -gt "$IDLE_THRESHOLD" ]; then
