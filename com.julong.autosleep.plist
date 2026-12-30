@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+    <!-- 服务唯一标识 -->
+    <key>Label</key>
+    <string>com.julong.autosleep</string>
+
+    <!-- 要运行的脚本路径 -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Volumes/Datas/Projects/macos_autosleep/auto_sleep.sh</string>
+    </array>
+
+    <!-- 登录时自动启动 -->
+    <key>RunAtLoad</key>
+    <true/>
+
+    <!-- 脚本意外退出时自动重启（保证常驻） -->
+    <key>KeepAlive</key>
+    <true/>
+
+    <!-- 启动失败重试间隔（秒） -->
+    <key>ThrottleInterval</key>
+    <integer>30</integer>
+
+</dict>
+</plist>
