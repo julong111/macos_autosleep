@@ -36,12 +36,12 @@ while true; do
         idle_status="❌"
     fi
 
-    if [ "$mouse_status" = "OK" ] && [ "$idle_status" = "OK" ]; then
+    if [ "$mouse_status" = "✅" ] && [ "$idle_status" = "✅" ]; then
         log "[$(date '+%H:%M:%S')] 鼠标：${mouse_idle}s，cpu：${cpu_idle}%，条件：鼠标${mouse_status}，空闲${idle_status}。睡眠"
         pmset sleepnow
         sleep 60
     else
-        log "[$(date '+%H:%M:%S')] 鼠标：${mouse_idle}s，cpu：${cpu_idle}%，条件：鼠标${mouse_status}，空闲${idle_status}。next"
+        log "[$(date '+%H:%M:%S')] 鼠标：${mouse_idle}s，cpu：${cpu_idle}%，条件：鼠标${mouse_status}，空闲${idle_status}"
     fi
 
 
